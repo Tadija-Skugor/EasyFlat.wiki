@@ -3,3 +3,5 @@
 | 0.1 | Napravljen predložak | Đana Pavić | 26.10.2024. |
 | 0.2 | Dodani funkcionalni zahtjevi | Đana Pavić | 27.10.2024. |
 | 0.3 | Dodani dionici i ostali zahtjevi | Đana Pavić | 28.10.2024. |
+| 0.4 | Dodan opis projektnog zadatka | Đana Pavić | 2.11.2024. |
+| 0.5 | Dodani obrasci uporabe | Đana Pavić | 3.11.2024. |
