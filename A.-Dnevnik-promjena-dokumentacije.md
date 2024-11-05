@@ -5,3 +5,4 @@
 | 0.3 | Dodani dionici i ostali zahtjevi | Đana Pavić | 28.10.2024. |
 | 0.4 | Dodan opis projektnog zadatka | Đana Pavić | 2.11.2024. |
 | 0.5 | Dodani obrasci uporabe | Đana Pavić | 3.11.2024. |
+| 0.6 | Dorađeni obrasci uporabe. <br>Dodani dijagrami obrazaca uporabe, <br>sekvencijski dijagrami i dijagram baze podataka | Đana Pavić | 5.11.2024. |
