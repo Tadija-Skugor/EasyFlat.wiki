@@ -7,3 +7,4 @@
 | 0.5 | Dodani obrasci uporabe | Đana Pavić | 3.11.2024. |
 | 0.6 | Dorađeni obrasci uporabe. <br>Dodani dijagrami obrazaca uporabe, <br>sekvencijski dijagrami i dijagram baze podataka | Đana Pavić | 5.11.2024. |
 | 0.7 | Dodani UML dijagrami | Đana Pavić | 11.11.2024. |
+| 0.8 | Dodana arhitektura sustava | Đana Pavić | 12.11.2024. |
