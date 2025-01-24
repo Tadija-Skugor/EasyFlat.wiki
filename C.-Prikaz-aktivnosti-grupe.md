@@ -64,7 +64,3 @@
 | Deployment ||||||6||
 | Izrada baze podataka ||||||3||
 | Izrada dizajna aplikacije ||||||3|5|
-
-# Dijagram pregleda promjena
-
-# Ključni izazovi i rješenja
