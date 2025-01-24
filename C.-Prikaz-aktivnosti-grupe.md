@@ -59,8 +59,8 @@
 | Dnevnik sastajanja |||1|||||
 | Zaključak i budući rad ||||||2||
 | Popis literature |||1|||||
-| Backend ||||||20||
-| Frontend ||||||6|21|
+| Backend ||||||20|3|
+| Frontend ||||||6|40|
 | Deployment ||||||6||
 | Izrada baze podataka ||||||3||
 | Izrada dizajna aplikacije ||||||3|5|
