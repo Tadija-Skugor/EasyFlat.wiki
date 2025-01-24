@@ -39,7 +39,7 @@
 
 |          | Filip Cvjetićanin | Tihomir Livaić | Đana Pavić | Mirta Krajačić | Marko Šarić | Tadija Škugor | Dona Weiner |
 | -------- | -------| ------| --------| -------- | ------- | -------- | ------ |
-| Upravljanje projektom ||||||3||
+| Upravljanje projektom ||||||5||
 | Opis projektnog zadatka |||3|||||
 | Funkcionalni zahtjevi |2|2|3|2|2|2|2|
 | Opis pojedinih obrazaca |||5|||||
@@ -52,18 +52,18 @@
 | Dijagram stanja ||||||||
 | Dijagram aktivnosti ||||||||
 | Dijagram komponenti ||||||||
-| Korištene tehnologije i alati ||||||5||
-| Ispitivanje programskog rješenja ||||||4||
+| Korištene tehnologije i alati ||||||7||
+| Ispitivanje programskog rješenja ||||||7||
 | Dijagram razmještaja ||||||||
 | Upute za puštanje u pogon ||||||||
 | Dnevnik sastajanja |||1|||||
 | Zaključak i budući rad ||||||2||
 | Popis literature |||1|||||
-| Backend ||||||12||
-| Frontend ||||||2|21|
-| Deployment ||||||4||
-| Izrada baze podataka ||||||2||
-| Izrada dizajna aplikacije ||||||1|5|
+| Backend ||||||20||
+| Frontend ||||||6|21|
+| Deployment ||||||6||
+| Izrada baze podataka ||||||3||
+| Izrada dizajna aplikacije ||||||3|5|
 
 # Dijagram pregleda promjena
 
