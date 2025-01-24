@@ -47,7 +47,7 @@
 | Sekvencijski dijagrami |||3|||||
 | Opis ostalih zahtjeva |||1|||||
 | Arhitektura i dizajn sustava |||5|||||
-| Baza podataka |||3|6||||
+| Baza podataka ||3|3|6||||
 | Dijagram razreda |||4|||||
 | Dijagram stanja |||3|||||
 | Dijagram aktivnosti |||3|||||
@@ -59,10 +59,10 @@
 | Dnevnik sastajanja |||1|||||
 | Zaključak i budući rad |||1|||2||
 | Popis literature |||1|||||
-| Backend |39|42||36||20|3|
-| Frontend |||||20|6|40|
+| Backend |39|38||36||20|3|
+| Frontend ||3|||20|6|40|
 | Deployment ||||||6||
-| Izrada baze podataka |3|2||6||3||
+| Izrada baze podataka |3|4||6||3||
 | Izrada dizajna aplikacije |||||7|3|5|
 
 # Dijagram pregleda promjena
