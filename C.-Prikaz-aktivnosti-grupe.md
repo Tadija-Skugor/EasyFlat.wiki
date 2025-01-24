@@ -64,3 +64,22 @@
 | Deployment ||||||6||
 | Izrada baze podataka |3|2||6||3||
 | Izrada dizajna aplikacije |||||7|3|5|
+
+# Dijagram pregleda promjena
+
+![](https://github.com/Tadija-Skugor/EasyFlat/blob/docs/gitAktivnosti/Commits%20over%20time.png)
+
+![](https://github.com/Tadija-Skugor/EasyFlat/blob/docs/gitAktivnosti/Filip-Cvjeticanin's%20Commits.png)
+
+![](https://github.com/Tadija-Skugor/EasyFlat/blob/docs/gitAktivnosti/Marko-Saric's%20Commits.png)
+
+![](https://github.com/Tadija-Skugor/EasyFlat/blob/docs/gitAktivnosti/MirtaKrajacic's%20Commits.png)
+
+![](https://github.com/Tadija-Skugor/EasyFlat/blob/docs/gitAktivnosti/Tadija-Skugor's%20Commits.png)
+
+![](https://github.com/Tadija-Skugor/EasyFlat/blob/docs/gitAktivnosti/Tihomir-Livaic's%20Commits.png)
+
+![](https://github.com/Tadija-Skugor/EasyFlat/blob/docs/gitAktivnosti/danaPavic's%20Commits.png)
+
+![](https://github.com/Tadija-Skugor/EasyFlat/blob/docs/gitAktivnosti/dona301's%20Commits.png)
+
