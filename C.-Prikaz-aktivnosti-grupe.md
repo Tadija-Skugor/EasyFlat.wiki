@@ -40,27 +40,27 @@
 |          | Filip Cvjetićanin | Tihomir Livaić | Đana Pavić | Mirta Krajačić | Marko Šarić | Tadija Škugor | Dona Weiner |
 | -------- | -------| ------| --------| -------- | ------- | -------- | ------ |
 | Upravljanje projektom ||||||5||
-| Opis projektnog zadatka |||3|||||
+| Opis projektnog zadatka |||4|||||
 | Funkcionalni zahtjevi |2|2|3|2|2|2|2|
 | Opis pojedinih obrazaca |||5|||||
 | Dijagram obrazaca |||3|||||
 | Sekvencijski dijagrami |||3|||||
 | Opis ostalih zahtjeva |||1|||||
-| Arhitektura i dizajn sustava |||4|||||
-| Baza podataka |||2|||||
-| Dijagram razreda |||3|||||
-| Dijagram stanja ||||||||
-| Dijagram aktivnosti ||||||||
-| Dijagram komponenti ||||||||
-| Korištene tehnologije i alati ||||||7||
-| Ispitivanje programskog rješenja ||||||7||
-| Dijagram razmještaja ||||||||
-| Upute za puštanje u pogon ||||||||
+| Arhitektura i dizajn sustava |||5|||||
+| Baza podataka |||3|6||||
+| Dijagram razreda |||4|||||
+| Dijagram stanja |||3|||||
+| Dijagram aktivnosti |||3|||||
+| Dijagram komponenti |||2|||||
+| Korištene tehnologije i alati |||3|||7||
+| Ispitivanje programskog rješenja |||6|||7||
+| Dijagram razmještaja |||2|||||
+| Upute za puštanje u pogon |||1|||||
 | Dnevnik sastajanja |||1|||||
-| Zaključak i budući rad ||||||2||
+| Zaključak i budući rad |||1|||2||
 | Popis literature |||1|||||
-| Backend ||||||20|3|
-| Frontend ||||||6|40|
+| Backend |39|42||36||20|3|
+| Frontend |||||20|6|40|
 | Deployment ||||||6||
-| Izrada baze podataka ||||||3||
-| Izrada dizajna aplikacije ||||||3|5|
+| Izrada baze podataka |3|2||6||3||
+| Izrada dizajna aplikacije |||||7|3|5|
